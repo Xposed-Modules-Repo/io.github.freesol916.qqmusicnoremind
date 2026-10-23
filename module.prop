@@ -1,0 +1,7 @@
+id=io.github.freesol916.qqmusicnoremind
+name=QQ音乐弹窗拦截
+version=v1.0
+versionCode=1
+author=Freesol916
+description=拦截 QQ音乐「流量提醒」推广弹窗，并自动触发「不再提醒」回调
+updateJson=https://raw.githubusercontent.com/Xposed-Modules-Repo/io.github.freesol916.qqmusicnoremind/main/update.json
