@@ -1,11 +1,14 @@
 # QQ音乐弹窗拦截
 
-<p>
-  <img alt="android" src="https://img.shields.io/badge/Android-8.0+-374151?style=flat-square">
-  <img alt="lsposed" src="https://img.shields.io/badge/LSPosed-xposedminversion_93-7c3aed?style=flat-square">
-  <img alt="version" src="https://img.shields.io/badge/version-1.0-2563eb?style=flat-square">
-  <img alt="scope" src="https://img.shields.io/badge/scope-com.tencent.qqmusic-1f2937?style=flat-square">
-  <img alt="license" src="https://img.shields.io/badge/license-Apache--2.0-16a34a?style=flat-square">
+<p align="center">
+  <a href="https://github.com/Xposed-Modules-Repo/io.github.freesol916.qqmusicnoremind/releases/latest">
+    <img alt="Release" src="https://img.shields.io/github/v/release/Xposed-Modules-Repo/io.github.freesol916.qqmusicnoremind?style=for-the-badge&labelColor=0d1117&color=00e5ff&logo=github&logoColor=white">
+  </a>
+  <a href="https://github.com/Xposed-Modules-Repo/io.github.freesol916.qqmusicnoremind/releases">
+    <img alt="Downloads" src="https://img.shields.io/github/downloads/Xposed-Modules-Repo/io.github.freesol916.qqmusicnoremind/total?style=for-the-badge&labelColor=0d1117&color=39ff88&logo=android&logoColor=white">
+  </a>
+  <img alt="LSPosed" src="https://img.shields.io/badge/LSPosed-API%20102-a855f7?style=for-the-badge&labelColor=0d1117">
+  <img alt="Target" src="https://img.shields.io/badge/QQ%E9%9F%B3%E4%B9%90-34d399?style=for-the-badge&labelColor=0d1117">
 </p>
 
 QQ音乐在移动数据下反复弹「流量提醒」，点「不再提醒」没用，设置里的开关也没用。这个模块直接把弹窗拦掉，同时把「不再提醒」的回调补上，让应用正常进主界面。
